@@ -101,6 +101,7 @@
 @@||b1g.ooo^
 @@||b1g.us^
 @@||b1gchlogos.xyz^
+@@||barfik.org^
 @@||beetx.cc^
 @@||business-cdn-8k.ru^
 @@||business-cdn-8k.su^
@@ -207,6 +208,7 @@
 @@||trendlla.xyz^
 @@||trx-ott.com^
 @@||tsclean.cc^
+@@||tshow.cc^
 @@||tv.business-cloud-8k.ru^
 @@||tvocean.cc^
 @@||ultav3.me^
@@ -215,14 +217,17 @@
 @@||vpn-esxtrapro.pro^
 @@||vpn.004421.xyz^
 @@||vpn.drm-26.com^
+@@||vpn.drm-26.com^
 @@||vpn.eg4k-pass.my^
 @@||vpn.tsclean.cc^
+@@||vpn.tshow.cc^
 @@||vpn.tvocean.cc^
 @@||webo.asia^
 @@||x86gfk.store^
 @@||xmnif78.online^
 @@||yobaba.site^
 @@||zeusxbg.top^
+
 
 
 ## [260218][vz] Private and public DNS
